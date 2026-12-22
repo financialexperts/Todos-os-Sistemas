@@ -96,7 +96,7 @@ button{font:inherit;color:inherit}
 .sis--gente .sis__figura{top:auto;bottom:0;transform:none;transform-origin:50% 100%}
 [data-sis="laura"] .sis__figura{right:7cqh;bottom:-14cqh;width:62cqh}
 [data-sis="cintia"] .sis__figura{right:3cqh;width:74cqh}
-[data-sis="vk"] .sis__figura{right:8cqh;width:104cqh}
+[data-sis="vk"] .sis__figura{right:-3cqh;width:86cqh}
 [data-sis="carro"] .sis__figura{right:3cqh;width:78cqh}
 
 @media (hover:hover){

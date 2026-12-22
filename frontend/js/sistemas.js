@@ -14,15 +14,16 @@
   //   larga        true para a caixinha ocupar dois lugares; mais: a segunda
   //                tela dela
   //
-  // A grade tem 2, 3 ou 4 colunas. Com 11 sistemas e um deles largo, são 12
-  // lugares, e nenhuma linha fica com buraco.
+  // A grade tem 2, 3 ou 4 colunas. Com 12 sistemas, nenhuma linha fica com
+  // buraco. Se a conta mudar, uma caixinha larga ajuda a fechar.
   var SISTEMAS = [
-    { nome: "Vanessa e Karine", texto: "Faça as contas das escolhas das duas. Tem também o Ligue os pontos e a Cruzadinha.", pasta: "Escolhas-Vanessa-e-Karine", img: "vk", cor: "lilas", gente: true, larga: true, mais: "cruz" },
+    { nome: "Vanessa e Karine", texto: "As contas das escolhas das duas, o Ligue os pontos e a Cruzadinha.", pasta: "Escolhas-Vanessa-e-Karine", img: "vk", cor: "lilas", gente: true },
     { nome: "Simulador de Renda da Laura", texto: "Combine as fontes de renda dela com o capital e as horas do dia.", pasta: "Simulador-de-renda", img: "laura", cor: "amarelo", gente: true },
     { nome: "Simulador da Cíntia", texto: "Ajude a Cíntia nas compras e veja o fluxo de caixa dela mudar.", pasta: "Simulador-Cintia", img: "cintia", cor: "verde", gente: true },
     { nome: "Simulador do Carro", texto: "Descubra quanto custa ter um carro e se ele é um ativo ou um passivo.", pasta: "Simulador-do-carro", img: "carro", cor: "azul" },
     { nome: "Fluxo de Caixa", texto: "Registre a sua receita e os seus gastos, mês a mês.", pasta: "Fluxo-de-Caixa", img: "fluxo", cor: "verde" },
     { nome: "Carteira de Investimentos", texto: "Descubra o seu perfil de investidor e monte a sua carteira.", pasta: "Carteira-de-Investimentos", img: "carteira", cor: "lilas" },
+    { nome: "Montagem de Carteira", texto: "Em grupo, monte 2 carteiras e dispute com a turma.", pasta: "Montagem-de-carteira", img: "montagem", cor: "azul" },
     { nome: "Teoria das Caixas", texto: "Planeje os seus sonhos e jogue o Qual é a caixa?", pasta: "Teoria-das-Caixas", img: "plano", cor: "amarelo" },
     { nome: "Milionário em 3 Passos", texto: "Troque, diminua e cancele gastos e veja quanto isso vira.", pasta: "Milionario-em-3-Passos", img: "passos", cor: "lilas" },
     { nome: "Calculadora Financeira", texto: "Valor final, parcela, valor inicial, taxa de juros e períodos.", pasta: "Calculadora-Financeira", img: "financeira", cor: "amarelo" },

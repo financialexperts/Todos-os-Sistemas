@@ -31,7 +31,7 @@ Se o repositório mudar de nome, o endereço muda junto e o botão dos sistemas 
 
 3. No sistema novo, coloque o botão: o `<a class="outros" …>` da barra do topo e o arquivo `frontend/css/outros-sistemas.css`, copiados de outro sistema.
 
-A grade tem 4 colunas no computador, 3 no tablet e 2 no celular. São 11 sistemas, e o da Vanessa e Karine ocupa dois lugares (`larga: true`), o que dá 12 e fecha todas as linhas. Com 12 sistemas, tire o `larga` dele.
+A grade tem 4 colunas no computador, 3 no tablet e 2 no celular. São 12 sistemas, um em cada lugar, e todas as linhas fecham. Se a conta mudar, uma caixinha larga (`larga: true`, que ocupa dois lugares) ajuda a fechar.
 
 ---
 
